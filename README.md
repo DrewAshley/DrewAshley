@@ -1,86 +1,56 @@
-# Drew Ashley
-## Multimedia Producer & Editor
-**Podcasts · Documentaries · Long-Form Storytelling · Podcast Launches · Sonic Branding**
+# Drew Ashley Austin
+### Audio Engineer · Spoken-Word Producer · Human-Centred AI Audio
 
-[**View / Download My CV**](./Drew-Ashley-CV.pdf) · [**Portfolio & Client Reviews**](https://www.upwork.com/freelancers/neptunestudio) · [**Email Me**](mailto:neptunestudio@pm.me)
+**I bridge human connection through sound, story and technology.**
 
-> **I BRIDGE HUMAN CONNECTION THROUGH STORY.**
+I am an audio engineer and multimedia producer with a foundation in music, film, television, documentary and digital media. My work spans dialogue editing, audio restoration, mixing, mastering, podcast production and long-form storytelling. Having collaborated and toured alongside Grammy Award-winning and Rock & Roll Hall of Fame artists and production professionals, I bring an understanding of both technical precision and the human performance behind exceptional audio.
 
-Give me the raw recordings, interviews, or footage. I’ll turn them into finished media.
+[**CV**](./Drew-Ashley-CV.pdf) · [**Portfolio & client reviews**](https://www.upwork.com/freelancers/neptunestudio) · [**Contact**](mailto:neptunestudio@pm.me)
 
-I’m a Multimedia Producer & Editor specializing in **Podcasts, Documentaries & Long-Form Storytelling**, with a second specialty in **Podcast Launches & Sonic Branding**.
+## Production experience
 
-My background spans podcast production, film/TV post-production, professional audio, music, sound design, and video—giving me a multidisciplinary understanding of how story, sound, and image work together.
+- Professional spoken-word editing, dialogue cleanup, sound design, mixing and mastering.
+- Full podcast post-production, launch planning, sonic branding and publishing workflows.
+- Top-Rated Upwork freelancer; producer of a globally ranked top 10% mental health podcast.
+- BA in Music Studies; Certified Podcast Manager; Descript Verified Expert; advanced mixing and mastering training.
 
-**You focus on the story. I handle what happens after you hit stop.**
+**Tools:** REAPER · Adobe Premiere Pro · Descript · iZotope RX · DaVinci Resolve
 
-**Story • Sound • Video**
+## Technical portfolio
+Independent demonstration projects prepared for publication, exploring scalable audio production, quality assurance and human-in-the-loop AI. These are new portfolio projects, not client credits or ElevenLabs internal tools. Developed with AI coding assistance; technical tests and their limits are documented in the prepared project packages. Separate repository links will be added when published.
 
-Podcast Launch Specialist • 3-Year Client Partnership • Producer of a Top 10% Globally Ranked Podcast • Top-Rated Upwork Freelancer
+| Project | What it demonstrates |
+|---|---|
+| Audio Quality Control Toolkit | Python/FFmpeg batch measurements, configurable checks and reports |
+| ElevenLabs Audio Lab | Consent-based TTS API request workflow, offline-tested; live experiment pending |
+| Audiobook Production Framework | Proposed chapter workflow, proofing, pickups and delivery gates |
+| AI Voice Quality Assessment | Structured listening, pronunciation and editorial sign-off |
+| Podcast Production Pipeline | Repeatable production handoffs and release quality control |
 
----
+## Selected work
+| Sample | Skills |
+|---|---|
+| [Audio podcast](https://open.spotify.com/episode/05hXPWyVRn9u7SxWl3jO3M) | Dialogue editing, pacing, mixing and mastering |
+| [Long-form interview](https://www.youtube.com/watch?v=o3Mo1bt3qmU) | Interview editing, narrative pacing, audio/video post |
+| [Documentary](https://www.youtube.com/watch?v=h-bI0sRNcVHc) | Documentary editing and storytelling |
+| [Episode trailer](https://www.youtube.com/shorts/1fHn-lZ8KRM) | Narrative compression, hook selection |
+| [Short-form video](https://www.youtube.com/shorts/IT1HJ-hv9rE) | Content repurposing |
+| [Documentary reel](https://www.youtube.com/shorts/geeyXDisCDs) | Promotional repurposing |
 
-## Selected Work
+### Selected production credits
+- **Boundless Body — Dr. Brian Tierney:** Producer and audio/video post-production; guest booking.
+- **Nature’s Ledger — Paulson Institute:** Season one audio editing; season two video editing.
+- **The Real Us — Joy & Gavin Taylor:** Co-production, post-production and branding.
+- **The IBS Dietitian — Kirsten Jackson:** Podcast video production and publishing.
+- **Fully Confused — Kajal Mathuria:** Audio editing, thumbnails and trailers.
+- **Service Titans — Anton Taylor:** Audio editing, thumbnails and publishing.
+- **Tholos Talks — Basilinna Institute:** Audio editing and sonic branding.
+- **A Life of Expression — Annalise Oatman:** Video editing, thumbnails and publishing.
+- **Can We Trust Each Other? — Randall Paul & John Morehead:** Video editing.
 
-| Work sample | Watch / Listen | Skills represented |
-| --- | --- | --- |
-| Long-form video | [Watch the episode](https://www.youtube.com/watch?v=o3Mo1bt3qmU) | Interview editing, narrative pacing, audio and video post-production |
-| Short-form video | [Watch the short](https://www.youtube.com/shorts/IT1HJ-hv9rE) | Content repurposing, concise storytelling, social video editing |
-| Episode trailer | [Watch the trailer](https://www.youtube.com/shorts/1fHn-lZ8KRM) | Hook selection, promotional storytelling, trailer editing |
-| Audio podcast | [Listen to the episode](https://open.spotify.com/episode/05hXPWyVRn9u7SxWl3jO3M) | Dialogue editing, pacing, mixing and mastering |
-| Documentary | [Watch the film](https://www.youtube.com/watch?v=h-bI0sRNcVHc) · [Watch the vertical reel](https://www.youtube.com/shorts/geeyXDisCDs) | Documentary editing, long-form storytelling, promotional repurposing |
+## Research interests
+Audiobook production, human-supervised synthesis and dubbing, narration consistency, audio quality control and ethical voice technology. I am interested in building workflows where technology supports—not replaces—human editorial judgement.
 
-[Explore more work and client feedback on Upwork →](https://www.upwork.com/freelancers/neptunestudio)
-
-## What I Bring to a Production
-
-### Multimedia Production & Editing
-- Podcast and documentary editing, from raw interviews and footage to finished media.
-- Dialogue cleanup, sound design, mixing and mastering.
-- Long-form video editing, trailers, reels and social clips.
-- Thumbnails, SEO show notes, newsletters and publishing.
-- Production coordination, guest outreach and monthly analytics.
-
-### Podcast Launches & Sonic Branding
-- Show positioning, launch planning and workflows built to sustain a podcast beyond season one.
-- Original intro/outro music, sound design and video intros.
-- Visual branding kits, cover art, banners and thumbnail templates.
-- Season trailers, initial episode production and promotional clips.
-- Hosting and platform setup, publishing preparation and audience retention planning.
-
-## Selected Production Credits
-
-| Podcast / Production | My contribution |
-| --- | --- |
-| **Boundless Body — Dr. Brian Tierney** | Producer; full audio/video post-production and guest booking. Top 10% globally ranked podcast. |
-| **The Real Us — Joy & Gavin Taylor** | Co-producer; video editing, full post-production and branding. |
-| **Nature’s Ledger — Paulson Institute** | Audio editing and sonic branding. |
-| **Fully Confused — Kajal Mathuria** | Audio editing, thumbnails and trailers. |
-| **Service Titans — Anton Taylor** | Audio editing, thumbnails and publishing. |
-| **Tholos Talks — Basilinna Institute** | Audio editing and sonic branding. |
-| **A Life of Expression — Annalise Oatman** | Video editing, thumbnails and publishing. |
-| **The IBS Dietitian — Kirsten Jackson** | Video editing. |
-| **Can We Trust Each Other? — Randall Paul & John Morehead** | Video editing. |
-
-## Credentials & Tools
-
-- **Certified Podcast Manager**
-- **Verified Descript Video Editing Expert**
-- **Mixing & Mastering Certifications**
-- **SEO & Social Media Management Certifications**
-- **Google Ads & Analytics Certifications**
-- **Bachelor’s Degree in Music Studies — Composition & Performance**
-- **Award-winning musician and Top-Rated Upwork freelancer**
-
-**Production:** Descript · REAPER · DaVinci Resolve · iZotope RX · CapCut  
-**Design & Collaboration:** Photoshop · Canva · Slack · Zoom
-
-## Availability & Contact
-
-Open to **remote full-time, part-time and contract opportunities** in multimedia production, podcast production, audio/video editing and podcast launches.
-
-- **Email:** [neptunestudio@pm.me](mailto:neptunestudio@pm.me)
-- **Portfolio & Reviews:** [upwork.com/freelancers/neptunestudio](https://www.upwork.com/freelancers/neptunestudio)
-- **CV:** [View / Download PDF](./Drew-Ashley-CV.pdf)
+Open to remote opportunities in audio engineering, audiobooks, podcast production and AI-assisted media production.
 
 *My CV is published under Drew Austin; my professional name is Drew Ashley.*
