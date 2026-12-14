@@ -17,15 +17,15 @@ I am an audio engineer and multimedia producer with a foundation in music, film,
 **Tools:** REAPER · Adobe Premiere Pro · Descript · iZotope RX · DaVinci Resolve
 
 ## Technical portfolio
-Independent demonstration projects prepared for publication, exploring scalable audio production, quality assurance and human-in-the-loop AI. These are new portfolio projects, not client credits or ElevenLabs internal tools. Developed with AI coding assistance; technical tests and their limits are documented in the prepared project packages. Separate repository links will be added when published.
+Independent demonstration projects exploring scalable audio production, quality assurance and human-in-the-loop AI. These are new portfolio projects, not client credits or ElevenLabs internal tools. Developed with AI coding assistance; technical tests and their limits are documented in each project. The QC toolkit and the API lab passed 10 local automated tests in total; live ElevenLabs synthesis has not yet been tested.
 
 | Project | What it demonstrates |
 |---|---|
-| Audio Quality Control Toolkit | Python/FFmpeg batch measurements, configurable checks and reports |
-| ElevenLabs Audio Lab | Consent-based TTS API request workflow, offline-tested; live experiment pending |
-| Audiobook Production Framework | Proposed chapter workflow, proofing, pickups and delivery gates |
-| AI Voice Quality Assessment | Structured listening, pronunciation and editorial sign-off |
-| Podcast Production Pipeline | Repeatable production handoffs and release quality control |
+| [Audio Quality Control Toolkit](https://github.com/DrewAshley/audio-quality-control-toolkit) | Python/FFmpeg batch measurements, configurable checks and reports |
+| [ElevenLabs Audio Lab](https://github.com/DrewAshley/elevenlabs-audio-lab) | Consent-based TTS API request workflow, offline-tested; live experiment pending |
+| [Audiobook Production Framework](https://github.com/DrewAshley/audiobook-production-framework) | Proposed chapter workflow, proofing, pickups and delivery gates |
+| [AI Voice Quality Assessment](https://github.com/DrewAshley/ai-voice-quality-assessment) | Structured listening, pronunciation and editorial sign-off |
+| [Podcast Production Pipeline](https://github.com/DrewAshley/podcast-production-pipeline) | Repeatable production handoffs and release quality control |
 
 ## Selected work
 | Sample | Skills |
